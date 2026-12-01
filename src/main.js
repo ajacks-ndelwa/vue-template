@@ -9,14 +9,15 @@ import Dashboard from './components/Dashboard.vue'
 import App from './App.vue'
 
 
-const router = createRouter({
+export const router = createRouter({
     history: createWebHistory(),
     routes: [
-        {path: '/', component: Home},
-        {path: '/about', component: About},
-        {path: '/login', component: Login},
-        {path: '/register', component: Register},
-        {path: '/dashboard', component: Dashboard},
+        { path: '/', component: Home },
+        { path: '/about', component: About },
+        { path: '/login', component: Login },
+        { path: '/register', component: Register },
+        { path: '/dashboard', component: Dashboard },
     ]
+    //Uta implement route guard maybe beforeEnter au beforeEach
 })
 createApp(App).use(router).mount('#app')

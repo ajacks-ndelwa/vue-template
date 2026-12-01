@@ -1,15 +1,85 @@
-nav{
+nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-a{
+a {
     text-decoration: none;
 }
 
-.menus{
+/* Hii ni ya hizo nav links */
+.menus {
     display: flex;
     gap: 8px;
     font-weight: 600;
+}
+
+/* Hii ni built in feature ya vue ina detect active link */
+.router-link-active {
+    background-color: blueviolet;
+    color: lightgray;
+    padding: 6px;
+    border-radius: 12px;
+}
+
+/* Hili ni container la for za auth */
+.container {
+    max-width: 360px;
+    margin: auto;
+    border: 1px blueviolet solid;
+    padding: 16px;
+}
+
+/* form field  */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Form yenyewe */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* form inputs  */
+input {
+    padding: 8px;
+    border-radius: 12px;
+    border: 1px blueviolet solid;
+}
+
+/* Button  */
+button {
+    background-color: blueviolet;
+    padding: 8px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+}
+
+/* Logout */
+.logout {
+    background-color: red;
+    padding: 8px;
+    border-radius: 12px;
+    border: none;
+    color: white;
+}
+
+/* Table stylings  */
+table {
+    border-collapse: collapse;
+    border: 1px blueviolet solid;
+    width: 60%;
+    text-align-last: left;
+    margin: auto;
+    line-height: 2;
+}
+
+thead {
+    background-color: blueviolet;
 }
